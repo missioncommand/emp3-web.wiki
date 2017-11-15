@@ -14,7 +14,7 @@ docker pull node:5.9.0
 * Run the following docker command
 
 ```bash
-docker run --rm --it -p 80:3000 -v (pwd):/code node:5.9.0 bin/bash
+docker run --rm --it -p 3000:3000 -v (pwd):/code node:5.9.0 bin/bash
 ```
 
 * Navigate to the code directory
@@ -34,4 +34,4 @@ grunt serve
 
 * The Developmental Validation Tool will be available at
 
-[localhost/src/validation](http://localhost/src/validation)
+[localhost:3000/src/validation](http://localhost:3000/src/validation)
