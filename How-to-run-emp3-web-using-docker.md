@@ -1,3 +1,6 @@
+**How to run EMP3-Web using Docker**
+===========
+
 * Clone the emp3-web Repository
 
 * Install [docker](https://docs.docker.com/engine/installation/)
