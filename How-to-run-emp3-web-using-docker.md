@@ -13,8 +13,13 @@ docker pull node:5.9.0
 
 * Run the following docker command
 
+**Linux**
 ```bash
 docker run --rm --it -p 3000:3000 -v (pwd):/code node:5.9.0 bin/bash
+```
+**Windows**
+```bash
+docker run --rm -it -p 3000:3000 -v (pwd):/code node:5.9.0 bin/bash
 ```
 
 * Navigate to the code directory
